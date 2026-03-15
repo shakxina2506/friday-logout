@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<h2> Profilingiz</h2>
+<p>Salom:{{ user.username }}</p>
+<p>email:{{user.email}}</p>
+<p>is active:{{user.is_active}}</p>
+<p>ism:{{user.firts_name}}</p>
+<p>Familya:{{user.last_name}}</p>
+<form method="post" action="{% url 'logout' %}">Tizimdan chiqish</form>
+
+</body>
+</html>

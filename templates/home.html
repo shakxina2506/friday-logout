@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<p>bu home sahifasi</p>
+<a href="{% url 'about' %}">About sahifasiga o'tish</a><br>
+<a href="{% url 'contact' %}">contact sahifasiga o'tish</a><br>
+
+<form method="post" action="{% url 'logout' %}">
+    {% csrf_token %}
+    <button type="submit">Tizimni tark etish</button>
+    <br>
+    <a href="{% url 'profile' %}">Profilingizga kiring</a>
+</form>
+</body>
+</html>
